@@ -1,0 +1,1 @@
+Research phases activities description.
