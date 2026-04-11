@@ -21,7 +21,7 @@ The **AI & Health Systems** cohort built projects, learnt new skills, and collab
 The Upskilling Labs approach is in three phases.
 
 1. ***[Specify](Specify)*** a problem statement.  
-2. ***Research*** the problem as part of a team (aka **pod**) to understand the problem in more detail and also understand what you do not know about the problem space. A goal of this phase is to identify what you do not know.  
-3. ***Develop*** and present solutions to the problem.
+2. ***[Research](Research)*** the problem as part of a team (aka **pod**) to understand the problem in more detail and also understand what you do not know about the problem space. A goal of this phase is to identify what you do not know.  
+3. ***[Develop](Develop)*** and present solutions to the problem.
 
 An underlying thread thru The Upskilling Labs approach is the use of artificial intelligence (AI) to assist in the research of the problem and the development of a solution.  
